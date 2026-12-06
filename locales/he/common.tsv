@@ -15,443 +15,443 @@
 	% of all commits	% מכלל הקומיטים
 	(Custom)	(מותאם אישית)
 	(none)	(ללא)
-#	1 file	
-#	16 bit	
-#	24 bit	
-#	24 bits/pixel	
-#	32 bit	
-#	32 bits/pixel	
-#	8 bit	
+	1 file	קובץ אחד
+	16 bit	16 סיביות
+	24 bit	24 סיביות
+	24 bits/pixel	24 סיביות לפיקסל
+	32 bit	32 סיביות
+	32 bits/pixel	32 סיביות לפיקסל
+	8 bit	8 סיביות
 	About	אודות
-#	Absolute	
-#	Absolute Colorimetric	
-#	Accented Edges	
+	Absolute	מוחלט
+	Absolute Colorimetric	קולורימטרי מוחלט
+	Accented Edges	קצוות מודגשים
 	Accessibility	נגישות
-#	Accurate	
-#	Actions	
-#	Activate Panel	
-#	Active	
-#	Actual Size	
-#	Adaptive	
+	Accurate	מדויק
+	Actions	פעולות
+	Activate Panel	הפעלת החלונית
+	Active	פעיל
+	Actual Size	גודל מקורי
+	Adaptive	אדפטיבי
 	Add	הוספה
 	Add a comment	הוספת הערה
-#	Add Guide	
+	Add Guide	הוספת קו עזר
 	Add to Dictionary	הוספה למילון
-#	Add to favorites	
-#	Add to Swatches	
+	Add to favorites	הוספה למועדפים
+	Add to Swatches	הוספה לדוגמיות צבע
 	Adjust	התאמה
-#	Adjustments	
+	Adjustments	התאמות
 	Advanced	מתקדם
 	Align	יישור
-#	Align center	
+	Align center	יישור למרכז
 	Align Left	יישור לשמאל
-#	Align left	
+	Align left	יישור לשמאל
 	Align Right	יישור לימין
-#	Align right	
+	Align right	יישור לימין
 	Align Text	יישור טקסט
-#	Align to Selection	
+	Align to Selection	יישור לבחירה
 	Alignment	יישור
 	Alignment:	יישור:
 	All	הכול
 	All Caps	אותיות רישיות בלבד
-#	All Categories	
+	All Categories	כל הקטגוריות
 	All files	כל הקבצים
-#	All Layers	
+	All Layers	כל השכבות
 	All pages	כל העמודים
-#	All Slices	
-#	Alpha	
-#	Alt	
-#	Always	
-#	Amount	
-#	Amount:	
-#	Angle	
-#	Angle:	
-#	Angular	
+	All Slices	כל הפרוסות
+	Alpha	אלפא
+	Alt	Alt
+	Always	תמיד
+	Amount	כמות
+	Amount:	כמות:
+	Angle	זווית
+	Angle:	זווית:
+	Angular	זוויתי
 	Animation	הנפשה
-#	Animation effects	
-#	Anti-Alias	
-#	Anti-alias	
-#	Any	
-#	Appearance	
-#theme	Appearance	
-#	Appearance Settings…	
-#	Application	
+	Animation effects	אפקטים של אנימציה
+	Anti-Alias	החלקת קצוות
+	Anti-alias	החלקת קצוות
+	Any	כל
+	Appearance	מראה
+theme	Appearance	מראה
+	Appearance Settings…	הגדרות מראה…
+	Application	יישום
 	Apply	החלה
 	Apply Character Style	החלת סגנון תווים
-#	Apply Data Set	
+	Apply Data Set	החלת מערך נתונים
 	Apply to:	החלה על:
-#	Arc	
+	Arc	קשת
 	Area	שטח
 	Arrange	סידור
 	Arrow	חץ
 	Arrows	חצים
-#	Artboard	
-#	Artboards	
-#	ArtCraft	
-#	ArtCraft Website	
-#	ArtCraft website	
-#	Artistic	
+	Artboard	משטח עבודה
+	Artboards	משטחי עבודה
+	ArtCraft	ArtCraft
+	ArtCraft Website	אתר ArtCraft
+	ArtCraft website	אתר ArtCraft
+	Artistic	אמנותי
 	Ascending	בסדר עולה
-#	Aspect Ratio	
+	Aspect Ratio	יחס רוחב־גובה
 	Assign	הקצאה
-#	Assign Profile…	
-#	Audio	
+	Assign Profile…	שיוך פרופיל…
+	Audio	שמע
 	Author	מחבר
-#	Author:	
+	Author:	מחבר:
 	Auto	אוטומטי
 	Auto ({percent}%)	אוטומטי ({percent}%)
-#	Auto Color	
-#	Automate	
+	Auto Color	צבע אוטומטי
+	Automate	אוטומציה
 	Automatic	אוטומטי
-#	Automatically	
-#	Available	
-#	Average	
-#	Background	
-#	Background Color	
-#	Background Contents	
+	Automatically	באופן אוטומטי
+	Available	זמין
+	Average	ממוצע
+	Background	רקע
+	Background Color	צבע רקע
+	Background Contents	תוכן הרקע
 	Backspace	Backspace
-#	Balance	
+	Balance	איזון
 	Bar	פס
-#	Baseline	
-#	Baseline Shift	
-#	Basic	
-#	Basic Latin	
-#	Batch	
-#	Batch…	
-#	Bend:	
-#	Bicubic	
+	Baseline	קו בסיס
+	Baseline Shift	הסטת קו הבסיס
+	Basic	בסיסי
+	Basic Latin	לטינית בסיסית
+	Batch	אצווה
+	Batch…	אצווה…
+	Bend:	כיפוף:
+	Bicubic	דו־קובי
 	Binary assets added	נכסים בינאריים שנוספו
 	Binary assets removed	נכסים בינאריים שהוסרו
-#	Bitmap	
-#	Black	
-#	Black & White	
-#	Black and white	
-#	Black Intensity	
-#	Blacks	
-#	Blend Mode	
-#	Blending Mode	
-#	Block	
-#	Blocks	
-#	Blue	
-#	Blur	
-#	Blur Angle	
+	Bitmap	מפת סיביות
+	Black	שחור
+	Black & White	שחור־לבן
+	Black and white	שחור ולבן
+	Black Intensity	עוצמת השחור
+	Blacks	שחורים
+	Blend Mode	מצב שילוב
+	Blending Mode	מצב מיזוג
+	Block	בלוק
+	Blocks	בלוקים
+	Blue	כחול
+	Blur	טשטוש
+	Blur Angle	זווית הטשטוש
 	Bold	מודגש
-#	Border	
-#	Border Thickness	
+	Border	גבול
+	Border Thickness	עובי הגבול
 	Borders	גבולות
-#	Both	
-#	Both sides	
+	Both	שניהם
+	Both sides	שני הצדדים
 	Bottom	למטה
-#	Bottom Left	
-#	Bottom Right	
+	Bottom Left	שמאל למטה
+	Bottom Right	ימין למטה
 	Bottom:	למטה:
 	Break Link	ניתוק קישור
-#	Brick	
-#	Brightness	
+	Brick	לבנים
+	Brightness	בהירות
 	Bring Forward	הבאה קדימה
-#	Bring to Front	
-#	Brown	
-#	Browse	
+	Bring to Front	העברה לחזית
+	Brown	חום
+	Browse	עיון
 	Browse…	עיון…
-#	Brush Size	
-#	Brush Strokes	
-#	Brushes	
-#	Bulge	
+	Brush Size	גודל המברשת
+	Brush Strokes	משיחות מכחול
+	Brushes	מברשות
+	Bulge	בליטה
 	Bullet	תבליט
-#	Burlap	
-#	Calculate	
+	Burlap	בד יוטה
+	Calculate	חישוב
 	Cancel	ביטול
-#	Canvas	
+	Canvas	משטח עבודה
 	Caption	כיתוב
-#	Cascade	
-#	Case Sensitive	
+	Cascade	מדורג
+	Case Sensitive	תלוי רישיות
 	Category	קטגוריה
-#	Category:	
+	Category:	קטגוריה:
 	Cell Size	גודל תא
 	Center	מרכז
-#	Center X	
-#	Center Y	
+	Center X	מרכז X
+	Center Y	מרכז Y
 	Centered	ממורכז
 	Centimeters	סנטימטרים
-#	Chamfer	
+	Chamfer	חיתוך פינות
 	Change	שינוי
-#	Change All	
+	Change All	שינוי הכול
 	Change Case	שינוי רישיות
-#	Change Panel Layout	
-#	Channel	
-#	Channel Mixer	
-#	Channels	
+	Change Panel Layout	שינוי פריסת החלוניות
+	Channel	ערוץ
+	Channel Mixer	מערבל ערוצים
+	Channels	ערוצים
 	Character	תו
-#	Character Styles	
+	Character Styles	סגנונות תווים
 	Characters	תווים
-#	Check for Updates	
-#	Check for updates	
-#	Check Spelling…	
-#	Checkerboard	
-#	Choose…	
+	Check for Updates	בדיקת עדכונים
+	Check for updates	בדוק עדכונים
+	Check Spelling…	בדיקת איות…
+	Checkerboard	לוח משבצות
+	Choose…	בחירה…
 	Circle	עיגול
 	City	עיר
-#	Clarity	
-#	Classic	
+	Clarity	בהירות
+	Classic	קלאסי
 	Clear	ניקוי
 	Clear All	ניקוי הכול
-#	Clear Guides	
-#	Clear History	
-#	Clear Recent Files	
+	Clear Guides	ניקוי קווי העזר
+	Clear History	ניקוי ההיסטוריה
+	Clear Recent Files	ניקוי רשימת הקבצים האחרונים
 	Clipboard	לוח
-#	Clipping Mask	
-#	Clone	
+	Clipping Mask	מסכת חיתוך
+	Clone	שכפול
 	Close	סגירה
-#	Close (Esc)	
-#	Close All	
-#	Close Panel	
-#	Cmd	
-#	CMYK Color	
-#	CMYK:	
-#	Coarse Dots	
+	Close (Esc)	סגירה (Esc)
+	Close All	סגירת הכול
+	Close Panel	סגירת החלונית
+	Cmd	Cmd
+	CMYK Color	צבע CMYK
+	CMYK:	CMYK:
+	Coarse Dots	נקודות גסות
 	Collapse	כיווץ
-#	Collate	
+	Collate	איסוף לפי סדר
 	Color	צבע
-#	Color Balance	
-#	Color Burn	
-#	Color Dodge	
-#	Color Management	
-#	Color Mode	
-#	Color Picker	
-#	Color Settings	
-#	Color Settings…	
-#	Color Space	
-#	Color Swatches	
-#	Color Table	
+	Color Balance	איזון צבע
+	Color Burn	צריבת צבע
+	Color Dodge	הבהרת צבע
+	Color Management	ניהול צבע
+	Color Mode	מצב צבע
+	Color Picker	בורר צבעים
+	Color Settings	הגדרות צבע
+	Color Settings…	הגדרות צבע…
+	Color Space	מרחב צבע
+	Color Swatches	דוגמיות צבע
+	Color Table	טבלת צבעים
 	Color:	צבע:
-#	Colorize	
+	Colorize	צביעה
 	Colors	צבעים
 	Colors:	צבעים:
-#	Color…	
-#	Colour	
+	Color…	צבע…
+	Colour	צבע
 	Column width	רוחב עמודה
 	Columns	עמודות
 	Columns:	עמודות:
 	Combine	שילוב
-#	Command	
+	Command	פקודה
 	Commands:	פקודות:
 	Comment	הערה
 	Comments	הערות
 	Commits	קומיטים
-#	Community	
+	Community	קהילה
 	Company	חברה
 	Compare	השוואה
 	Comparison	השוואה
-#	Compatibility	
-#	Composite	
-#	Compression	
-#	Cone	
+	Compatibility	תאימות
+	Composite	מרוכב
+	Compression	דחיסה
+	Cone	חרוט
 	Contains	מכיל
-#	Continue	
-#	Contrast	
+	Continue	המשך
+	Contrast	ניגודיות
 	Contributors	תורמים
 	Convert	המרה
-#	Convert to Shape	
-#	Convert to sRGB	
+	Convert to Shape	המרה לצורה
+	Convert to sRGB	המרה ל־sRGB
 	Copies	עותקים
-#	Copies:	
+	Copies:	עותקים:
 	Copy	העתקה
 	Copyright	זכויות יוצרים
-#	Copyrighted	
-#	Corner	
-#	Corners	
-#	Correction	
-#	Couldn't open {name}: {e}	
-#@msg	Couldn't open {name}: {e}	
+	Copyrighted	מוגן בזכויות יוצרים
+	Corner	פינה
+	Corners	פינות
+	Correction	תיקון
+	Couldn't open {name}: {e}	לא ניתן לפתוח את {name}: {e}
+@msg	Couldn't open {name}: {e}	לא ניתן לפתוח את {name}: {e}
 	Country	מדינה
-#	Crack Brightness	
-#	Crack Depth	
-#	Crack Spacing	
+	Crack Brightness	בהירות הסדק
+	Crack Depth	עומק הסדק
+	Crack Spacing	מרווח הסדקים
 	Create	יצירה
-#	Create Clipping Mask	
+	Create Clipping Mask	יצירת מסכת חיתוך
 	Crop	חיתוך
-#	Cross	
-#	Crosshatch	
-#	Crystallize	
-#	Crystallize…	
-#	Ctrl	
+	Cross	צלב
+	Crosshatch	הצלבה
+	Crystallize	התגבשות
+	Crystallize…	התגבשות…
+	Ctrl	Ctrl
 	Current	נוכחי
 	Current page	העמוד הנוכחי
-#	Current Time	
-#	Curvature	
-#	Curve	
-#	Curves	
-#	Curves…	
+	Current Time	השעה הנוכחית
+	Curvature	עקמומיות
+	Curve	עקומה
+	Curves	עקומות
+	Curves…	עקומות…
 	Custom	מותאם אישית
 	Customize…	התאמה אישית…
 	Cut	גזירה
-#	Cyan	
+	Cyan	ציאן
 	Dark	כהה
-#	Dark Gray	
-#	Dark gray	
-#	Dark Strokes	
-#	Dark Theme	
-#	Darken	
-#	Darkness	
+	Dark Gray	אפור כהה
+	Dark gray	אפור כהה
+	Dark Strokes	משיכות כהות
+	Dark Theme	ערכת נושא כהה
+	Darken	הכהיה
+	Darkness	כהות
 	Dashed	מקווקו
 	Data	נתונים
-#	Data Sets	
-#	Date	
+	Data Sets	מערכי נתונים
+	Date	תאריך
 	Date and Time	תאריך ושעה
-#	Date Created	
+	Date Created	תאריך יצירה
 	Date format	תבנית תאריך
-#	Dates	
-#	De-Interlace	
+	Dates	תאריכים
+	De-Interlace	ביטול שזירה
 	Decrease Font Size	הקטנת גודל הגופן
 	Default	ברירת מחדל
 	Delete	מחיקה
-#	Delete Brush	
-#	Delete Group	
-#	Delete Layer	
-#	Delete Mask	
+	Delete Brush	מחיקת מברשת
+	Delete Group	מחיקת קבוצה
+	Delete Layer	מחיקת שכבה
+	Delete Mask	מחיקת מסכה
 	Delete Style	מחיקת סגנון
-#	Delete Workspace	
+	Delete Workspace	מחיקת סביבת עבודה
 	Deleted	נמחק
-#	Delete…	
-#	Depth	
-#	Desaturate	
+	Delete…	מחיקה…
+	Depth	עומק
+	Desaturate	הפחתת רוויה
 	Descending	בסדר יורד
-#	Description	
+	Description	תיאור
 	Description:	תיאור:
-#	Deselect	
-#	Deselect All	
-#	Destination	
-#	Destination:	
-#	Details	
+	Deselect	ביטול בחירה
+	Deselect All	ביטול כל הבחירות
+	Destination	יעד
+	Destination:	יעד:
+	Details	פרטים
 	Diagonal	אלכסוני
-#	Diameter	
-#	Diameter:	
+	Diameter	קוטר
+	Diameter:	קוטר:
 	Diamond	מעוין
-#	Difference	
-#	Diffuse Glow	
-#	Diffusion	
-#	Digits	
-#	Dimensions	
-#	Direct Selection Tool	
-#	Direction	
-#	Direction Balance	
+	Difference	הפרש
+	Diffuse Glow	זוהר מפוזר
+	Diffusion	פיזור
+	Digits	ספרות
+	Dimensions	מידות
+	Direct Selection Tool	כלי בחירה ישירה
+	Direction	כיוון
+	Direction Balance	איזון כיוון
 	Direction:	כיוון:
-#	Discard	
+	Discard	התעלמות
 	Discord	Discord
-#	Discretionary Ligatures	
-#	Dismiss	
+	Discretionary Ligatures	ליגטורות לפי שיקול דעת
+	Dismiss	סגירה
 	Display	תצוגה
 	Display name	שם תצוגה
-#	Distance	
-#	Distort	
-#	Distortion	
-#	Distribute	
-#	Divide	
-#	Dock Panel	
+	Distance	מרחק
+	Distort	עיוות
+	Distortion	עיוות
+	Distribute	פיזור אחיד
+	Divide	חלוקה
+	Dock Panel	עיגון החלונית
 	Document	מסמך
 	Document Title	כותרת המסמך
 	Documents	מסמכים
 	Don't Save	לא לשמור
-#	Done	
+	Done	סיום
 	Dot	נקודה
 	Dots	נקודות
 	Dotted	מנוקד
-#	Double-click	
+	Double-click	לחיצה כפולה
 	Down	למטה
-#	Download	
+	Download	הורדה
 	Draft	טיוטה
 	Draw	ציור
-#	Drop Shadow	
-#	Drop Shadow…	
-#	Duplicate	
-#	Duplicate Layer	
-#	Duplicate…	
-#	Duplication	
-#	Duration	
+	Drop Shadow	צל נופל
+	Drop Shadow…	צל נופל…
+	Duplicate	שכפול
+	Duplicate Layer	שכפול שכבה
+	Duplicate…	שכפול…
+	Duplication	שכפול
+	Duration	משך
 	Dutch	הולנדית
-#	Dynamic	
-#	Dynamics	
-#	Edge	
-#	Edge Brightness	
-#	Edge Intensity	
-#	Edge Only	
-#	Edge Simplicity	
-#	Edge Thickness	
-#	Edge Width	
-#	Edit	
-#	Edit Contents	
-#	Edit Original	
-#	Edit Toolbar	
+	Dynamic	דינמי
+	Dynamics	דינמיקה
+	Edge	קצה
+	Edge Brightness	בהירות הקצה
+	Edge Intensity	עוצמת הקצה
+	Edge Only	קצוות בלבד
+	Edge Simplicity	פשטות הקצוות
+	Edge Thickness	עובי הקצה
+	Edge Width	רוחב הקצה
+	Edit	עריכה
+	Edit Contents	עריכת התוכן
+	Edit Original	עריכת המקור
+	Edit Toolbar	עריכת סרגל הכלים
 	Editing	עריכה
 	Edit…	עריכה…
-#	Effect	
+	Effect	אפקט
 	Effects	אפקטים
-#	Elevation	
-#	Eliminate	
-#	Ellipse	
-#	Ellipse Tool	
+	Elevation	גובה
+	Eliminate	הסרה
+	Ellipse	אליפסה
+	Ellipse Tool	כלי אליפסה
 	Ellipsis	שלוש נקודות
 	Em Dash	מקף ארוך
 	Em Space	רווח Em
-#	Embed	
+	Embed	הטמעה
 	Emboss	תבליט
 	En Dash	מקף בינוני
 	En Space	רווח En
-#	Enable	
-#	Endpoint	
-#	Enlarged	
-#	Enter	
-#	Entire Font	
+	Enable	הפעלה
+	Endpoint	נקודת קצה
+	Enlarged	מוגדל
+	Enter	Enter
+	Entire Font	הגופן כולו
 	Envelope DL	מעטפה DL
-#	Erase	
+	Erase	מחיקה
 	Eraser	מחק
-#	Eraser Tool	
-#	Error	
-#	Even Fields	
+	Eraser Tool	כלי מחק
+	Error	שגיאה
+	Even Fields	שדות זוגיים
 	Even pages only	עמודים זוגיים בלבד
-#	Exact	
+	Exact	מדויק
 	Example: {sample}	דוגמה: {sample}
-#	Exclusion	
-#	Exit	
+	Exclusion	החרגה
+	Exit	יציאה
 	Expand	הרחבה
 	Export	ייצוא
-#	Export As	
-#	Export As…	
-#	Export Options	
+	Export As	ייצוא בשם
+	Export As…	ייצוא בשם…
+	Export Options	אפשרויות ייצוא
 	Export PDF	ייצוא PDF
-#	Export to	
-#	Exported to {path}	
+	Export to	ייצוא אל
+	Exported to {path}	יוצא אל {path}
 	Exported {path}	הייצוא הושלם: {path}
-#	Export…	
-#	Exposure	
+	Export…	ייצוא…
+	Exposure	חשיפה
 	Expression	ביטוי
-#	Extract	
-#	Eyedropper	
-#	Eyedropper Tool	
-#	Faded Film	
-#	Fast	
-#	Favorites	
-#	Feather	
+	Extract	חילוץ
+	Eyedropper	טפטפת
+	Eyedropper Tool	כלי הטפטפת
+	Faded Film	סרט דהוי
+	Fast	מהיר
+	Favorites	מועדפים
+	Feather	ריכוך קצוות
 	Field	שדה
 	Field properties	מאפייני שדה
 	Fields	שדות
 	Fields:	שדות:
 	File	קובץ
-#	File Format	
-#	File Handling	
-#	File Info…	
-#	File Name	
-#	File Size	
+	File Format	תבנית קובץ
+	File Handling	טיפול בקבצים
+	File Info…	פרטי קובץ…
+	File Name	שם הקובץ
+	File Size	גודל הקובץ
 #@id	file.close	
-#	Files	
+	Files	קבצים
 	Fill	מילוי
-#	Fill:	
-#	Filter	
+	Fill:	מילוי:
+	Filter	מסנן
 	Find	חיפוש
 	Find and Replace	חיפוש והחלפה
 	Find Next	חיפוש הבא
 	Find:	חיפוש:
-#	Find…	
+	Find…	חיפוש…
 #	Fine Dots	
 	Finish	סיום
 	First	ראשון
@@ -460,16 +460,16 @@
 #	Fit in View	
 #	Fixed	
 #	Flash	
-#	Flatten	
+	Flatten	השטחה
 #	Flip	
 	Flip Horizontal	היפוך אופקי
 	Flip Vertical	היפוך אנכי
 	Focus	מיקוד
-#	Folder	
+	Folder	תיקייה
 	Font	גופן
 	Font Size	גודל גופן
-#	Font size	
-#	Font Size:	
+	Font size	גודל גופן
+	Font Size:	גודל גופן:
 	Font:	גופן:
 	Fonts	גופנים
 	Format	עיצוב
@@ -480,7 +480,7 @@
 #	Free Transform	
 #	French	
 #	Frequency	
-#	From	
+	From	מ־
 #	Frosted	
 #	Full	
 	Full Screen	מסך מלא
@@ -513,13 +513,13 @@
 #	Grainy Dots	
 	Graphic	גרפיקה
 #	Graphics	
-#	Gray	
+	Gray	אפור
 #	Gray Gamma 2.2	
 	Grayscale	גווני אפור
-#	Green	
+	Green	ירוק
 #	Grid	
 #	Grid Size:	
-#	Grid view	
+	Grid view	תצוגת רשת
 #	Gridline every	
 	Group	קיבוץ
 #	Group with	
@@ -527,14 +527,14 @@
 #	Grout Width	
 #	Guides	
 #	Halftone Pattern	
-#	Hand	
-#	Hand Tool	
+	Hand	יד
+	Hand Tool	כלי היד
 #	Hard	
 #	Hard Light	
 #	Hard Mix	
 	Headings	כותרות
 	Heart	לב
-#	Height	
+	Height	גובה
 	Height:	גובה:
 	Help	עזרה
 #	Hexagon	
@@ -544,10 +544,10 @@
 #	Hide All	
 #	Hide Grid	
 #	Hide Others	
-#	High	
+	High	גבוהה
 #	High Pass	
-#	High Resolution	
-#	High resolution	
+	High Resolution	רזולוציה גבוהה
+	High resolution	רזולוציה גבוהה
 #	Highlight Area	
 #	Highlights	
 	Hindi	הינדי
@@ -556,19 +556,19 @@
 	Hollow	חלול
 	Home	בית
 	Horizontal	אופקי
-#	Horizontal scale	
-#	Horizontally	
+	Horizontal scale	קנה מידה אופקי
+	Horizontally	אופקית
 #	Hue	
 #	Hue Shift	
 #	Hue/Saturation…	
 	Hyphenation	מיקוף
-#	Icon	
+	Icon	סמל
 #	Ignore	
 	Ignore All	התעלמות מהכול
-#	Image	
+	Image	תמונה
 #	Image Size	
-#	Images	
-#	Import	
+	Images	תמונות
+	Import	ייבוא
 	Import…	ייבוא…
 	Inches	אינצ'ים
 	Increase Font Size	הגדלת גודל גופן
@@ -591,18 +591,18 @@
 #	Interpolation	
 #	Intersect	
 	Intersection	חיתוך
-#	Invert	
+	Invert	היפוך צבעים
 #	Invert Mask	
 #	Isolate	
 	Italian	איטלקית
 	Italic	נטוי
 	Japanese	יפנית
 #	Join	
-#	Join our Discord	
-#	Join the ArtCraft Discord	
+	Join our Discord	הצטרפות ל־Discord שלנו
+	Join the ArtCraft Discord	הצטרפות ל־Discord של ArtCraft
 #	Join the ArtCraft Discord…	
 #	Join us on Discord	
-#	just now	
+	just now	הרגע
 	Justification	יישור
 	Justify	יישור לשני הצדדים
 #	Keep:	
@@ -613,7 +613,7 @@
 #	Kind	
 	Korean	קוריאנית
 #	Lab	
-#	Label	
+	Label	תווית
 	Labels	תוויות
 	Landscape	לרוחב
 	Language	שפה
@@ -624,9 +624,9 @@
 #	Lasso Tool	
 	Last	אחרון
 	Last commit	הקומיט האחרון
-#	Later	
+	Later	מאוחר יותר
 #	Layer	
-#	Layers	
+	Layers	שכבות
 	Layout	פריסה
 #	Layout:	
 #	Leading	
@@ -638,7 +638,7 @@
 #	Length	
 #	Length:	
 #	Lens Flare	
-#	Less	
+	Less	פחות
 	Letter	מכתב
 #	Level	
 	Level 1	רמה 1
@@ -653,7 +653,7 @@
 #	Light Blue	
 #	Light Direction	
 #	Light Gray	
-#	Light gray	
+	Light gray	אפור בהיר
 #	Light Intensity	
 #	Light Theme	
 #	Light Type	
@@ -677,29 +677,29 @@
 	Links	קישורים
 	List	רשימה
 #	List View	
-#	List view	
+	List view	תצוגת רשימה
 	Location	מיקום
 #	Location:	
 #	Lock	
 #	Lock Guides	
 #	Lock Slices	
-#	Locked	
+	Locked	נעול
 #	Long Lines	
 #	Long Strokes	
-#	Low	
+	Low	נמוכה
 	lowercase	אותיות קטנות
 #	Luminance	
 #	Luminosity	
 #	Magenta	
 #	Magic Wand Tool	
-#	Magnification	
+	Magnification	הגדלה
 	Margins	שוליים
 #	Mask	
 #	Masks	
 #	Matte	
-#	Maximize	
+	Maximize	הגדלה
 	Maximum	מקסימום
-#	Measure	
+	Measure	מדידה
 #	Median	
 	Medium	בינוני
 #	Medium Dots	
@@ -711,35 +711,35 @@
 	Merged PRs	בקשות משיכה שמוזגו
 #	Mesh	
 #	Message:	
-#	Metadata	
+	Metadata	מטא־נתונים
 #	Method	
 #	Method:	
 #	Mezzotint	
 #	Mezzotint…	
 	Middle	אמצע
-#	Midpoint	
+	Midpoint	נקודת אמצע
 #	Midtones	
 	Millimeters	מילימטרים
-#	Minimize	
+	Minimize	מזעור
 	Minimum	מינימום
 #	Mirror	
 #	Missing	
-#	Mobile	
+	Mobile	נייד
 #	Mode	
 #	Mode:	
 	Model	מודל
 	Models	מודלים
 #	Modern	
-#	Modified	
+	Modified	שונה
 #	Modify	
 #	Monitor RGB	
 #	Mono	
 #	Monochrome	
-#	More	
+	More	עוד
 #	Mosaic	
 #	Mosaic Tiles	
 #	Motion	
-#	Move	
+	Move	העברה
 	Move Down	הזזה למטה
 #	Move Panel	
 	Move Up	הזזה למעלה
@@ -750,7 +750,7 @@
 	Navigation	ניווט
 #	Navigator	
 #	Neon Glow	
-#	Never	
+	Never	לעולם לא
 	New	חדש
 	New Document	מסמך חדש
 	New document	מסמך חדש
@@ -769,7 +769,7 @@
 #	Next Appearance Mode	
 	Next Change	השינוי הבא
 	Next Page	העמוד הבא
-#	Next page	
+	Next page	העמוד הבא
 	No	לא
 	No Color	ללא צבע
 #	No Dither	
@@ -777,10 +777,10 @@
 #	No document	
 #	No document open	
 	No limit	ללא הגבלה
-#	No matches.	
+	No matches.	לא נמצאו התאמות.
 #	No matching commands	
-#	No recent files	
-#	No results	
+	No recent files	אין קבצים אחרונים
+	No results	אין תוצאות
 #	No Selection	
 #	No selection	
 #	Noise	
@@ -802,29 +802,29 @@
 	Omit	השמטה
 	On	מופעל
 #	Only Web Colors	
-#	Opacity	
-#	Opacity:	
+	Opacity	אטימות
+	Opacity:	אטימות:
 	Open	פתיחה
-#	Open link	
-#	Open Recent	
+	Open link	פתיחת קישור
+	Open Recent	פתיחה אחרונה
 #	OpenType	
-#	Open…	
+	Open…	פתיחה…
 #	Optimized	
 	Options	אפשרויות
 	Options…	אפשרויות…
-#	Orange	
+	Orange	כתום
 #	Ordinals	
 	Orientation	כיוון
-#	Orientation:	
-#	Original	
+	Orientation:	כיוון:
+	Original	מקורי
 	Other	אחר
 #	Outer Glow…	
 	Outline	חלוקה לרמות
-#	Output	
+	Output	פלט
 #	Output:	
 #	Outside	
 	Oval	אליפסה
-#	Overlap:	
+	Overlap:	חפיפה:
 #	Overlay	
 #	Package…	
 	Page	עמוד
@@ -834,7 +834,7 @@
 #	Panel	
 #	Panel menu	
 #	Panel Options…	
-#	Panels	
+	Panels	חלוניות
 	Paper	נייר
 	Paragraph	פסקה
 #	Paragraph Styles	
@@ -842,10 +842,10 @@
 	Paste	הדבקה
 	Paste Special	הדבקה מיוחדת
 #	Patchwork	
-#	Path	
+	Path	נתיב
 #	Path:	
-#	Paths	
-#	Pattern	
+	Paths	נתיבים
+	Pattern	תבנית
 #	Pattern Type	
 	Pause	השהיה
 	Pen	עט
@@ -854,15 +854,15 @@
 #	Pencil Tool	
 #	Pentagon	
 #	Percent	
-#	Percentage	
+	Percentage	אחוז
 #	Performance	
-#	Perimeter	
+	Perimeter	היקף
 #	Perspective	
-#	Photo	
+	Photo	תמונה
 #	Photocopy	
 	Picas	פיקות
 #	Pin Light	
-#	Pink	
+	Pink	ורוד
 #	Pixel	
 #	Pixelate	
 #	Pixels	
@@ -872,21 +872,21 @@
 #	Pointillize	
 #	Pointillize…	
 	Points	נקודות
-#	Polygon	
+	Polygon	מצולע
 #	Polygon Tool	
-#	Polyline	
+	Polyline	קו שבור
 	Portrait	לאורך
 #	Portuguese	
 	Position	מיקום
 	Position:	מיקום:
 #	Postcard	
-#	Poster	
+	Poster	פוסטר
 #	Poster Edges	
 #	Posterization	
 #	Posterize	
-#	Preferences	
-#	Preferences…	
-#	Prefix	
+	Preferences	העדפות
+	Preferences…	העדפות…
+	Prefix	קידומת
 #	Preserve	
 #	Preserve Luminosity	
 #	Preset	
@@ -900,12 +900,12 @@
 	Previous	הקודם
 	Previous Change	השינוי הקודם
 	Previous Page	העמוד הקודם
-#	Previous page	
+	Previous page	העמוד הקודם
 	Print	הדפסה
 	Printer	מדפסת
-#	Printer:	
+	Printer:	מדפסת:
 	Printing	הדפסה
-#	Print…	
+	Print…	הדפסה…
 #	Profile	
 #	Progressive	
 #	Proof Setup	
@@ -914,9 +914,9 @@
 	PRs	בקשות משיכה
 #	Public Domain	
 #	Punctuation	
-#	Purple	
+	Purple	סגול
 	Pyramid	פירמידה
-#	Quality	
+	Quality	איכות
 #	Quick Actions	
 #	Radial	
 #	Radial Blur	
@@ -930,7 +930,7 @@
 #	Rasterize	
 #	Ratio	
 #	Rays	
-#	Ready	
+	Ready	מוכן
 	Real name	שם אמיתי
 	Recent	אחרונים
 	Recent Colors	צבעים אחרונים
@@ -939,7 +939,7 @@
 	Rectangle	מלבן
 #	Rectangle Tool	
 #	Rectangular	
-#	Red	
+	Red	אדום
 	Redo	ביצוע מחדש
 #	Reduce Noise	
 #	Refine	
@@ -950,7 +950,7 @@
 #	Relative Colorimetric	
 	Relaxed	מרווח
 #	Relief	
-#	Reload	
+	Reload	טעינה מחדש
 	Remove	הסרה
 	Remove Background	הסרת רקע
 #	Remove from favorites	
@@ -968,17 +968,17 @@
 	Reset	איפוס
 #	Reset Preferences	
 	Reset…	איפוס…
-#	Resize panel window	
-#	Resize panels	
-#	Resolution	
-#	Resolution:	
-#	Restore	
+	Resize panel window	שינוי גודל חלון החלונית
+	Resize panels	שינוי גודל החלוניות
+	Resolution	רזולוציה
+	Resolution:	רזולוציה:
+	Restore	שחזור
 	Result	תוצאה
 #	Resume	
-#	Reveal in Finder	
+	Reveal in Finder	הצגה ב־Finder
 #	Reverse	
 	Reverse the order	היפוך הסדר
-#	Revert	
+	Revert	חזרה לגרסה השמורה
 	Review	סקירה
 #	RGB	
 #	RGB Color	
@@ -987,13 +987,13 @@
 #	Right Diagonal	
 	Right:	ימין:
 	Rotate	סיבוב
-#	Rotate:	
+	Rotate:	סיבוב:
 	Rotation	סיבוב
 	Rotation:	סיבוב:
 	Rounded Rectangle	מלבן מעוגל
 #	Roundness	
 #	Roundness:	
-#	Rows	
+	Rows	שורות
 	Ruler	סרגל
 #	Rulers	
 #	Rulers & Grids	
@@ -1005,7 +1005,7 @@
 #	Save a Copy	
 #	Save a Copy…	
 	Save As	שמירה בשם
-#	Save as PDF	
+	Save as PDF	שמירה כ־PDF
 	Save as Template	שמירה כתבנית
 #	Save as Template…	
 #	Save As…	
@@ -1023,7 +1023,7 @@
 #	Screen Mode	
 	Scripts	כתבים
 	Search	חיפוש
-#	Security	
+	Security	אבטחה
 #	Segments	
 	Select	בחירה
 	Select All	בחירת הכול
@@ -1035,13 +1035,13 @@
 #	Selective	
 	Send Backward	העברה אחורה
 #	Send to Back	
-#	Sensitivity	
-#	Sent to {printer}	
+	Sensitivity	רגישות
+	Sent to {printer}	נשלח אל המדפסת {printer}
 #	Services	
 	Set	קביעה
 	Set as Default	הגדרה כברירת מחדל
 #	Set:	
-#	Settings	
+	Settings	הגדרות
 #	Settings:	
 	Settings…	הגדרות…
 	Shadow	צל
@@ -1068,7 +1068,7 @@
 #	Show Rulers	
 	Show rulers	הצגת סרגלים
 #	Show Tool Tips	
-#	Show:	
+	Show:	הצגה:
 #	Sides:	
 #	Simplify	
 	Size	גודל
@@ -1095,7 +1095,7 @@
 #	Solarize	
 	Sort	מיון
 	Sort by	מיון לפי
-#	Source	
+	Source	מקור
 #	Source code on GitHub	
 	Spaces	רווחים
 	Spacing	ריווח
@@ -1115,13 +1115,13 @@
 #	sRGB IEC61966-2.1	
 	Stacked	מוערם
 #	Stained Glass	
-#	Stamp	
+	Stamp	חותמת
 	Standard	סטנדרטי
 #	Standard Ligatures	
 	Star	כוכב
 	Start at:	התחלה ב:
 	Statistics	סטטיסטיקה
-#	Status	
+	Status	מצב
 	Status Bar	שורת המצב
 #	Stippled	
 	Stop	עצירה
@@ -1141,11 +1141,11 @@
 #	Subdivisions	
 	Subject	נושא
 	Subscript	כתב תחתי
-#	Subset	
+	Subset	תת־קבוצה
 	Subtitle	כותרת משנה
 #	Subtract	
 #	Sumi-e	
-#	Summary	
+	Summary	סיכום
 	Superscript	כתב עילי
 #	Swatches	
 	Symbol	סמל
@@ -1168,15 +1168,15 @@
 	Text:	טקסט:
 #	Texture	
 	The passwords don't match.	הסיסמאות אינן תואמות.
-#	Theme	
+	Theme	ערכת נושא
 	Thickness	עובי
 	This document has no bookmarks.	אין סימניות במסמך זה.
 #	Threshold	
-#	Thumbnails	
+	Thumbnails	תמונות ממוזערות
 #	Tile	
 #	Tile Size	
 #	Tilt	
-#	Time	
+	Time	שעה
 #	Timecode	
 #	Timeline	
 #	Tint	
@@ -1185,7 +1185,7 @@
 #	To	
 #	Tolerance	
 #	Tolerance:	
-#	Tool	
+	Tool	כלי
 #	Toolbars	
 	Tools	כלים
 	Top	למעלה
@@ -1207,7 +1207,7 @@
 	Type	סוג
 #	Type Tool	
 	Type:	סוג:
-#	Typewriter	
+	Typewriter	מכונת כתיבה
 #	Type…	
 	Typing	הקלדה
 	Underline	קו תחתון
@@ -1216,28 +1216,28 @@
 	Ungroup	פירוק קבוצה
 #	Uniform	
 	Union	איחוד
-#	Units	
-#	Unknown	
-#	Unlock	
+	Units	יחידות
+	Unknown	לא ידוע
+	Unlock	ביטול נעילה
 #	Unsaved changes	
 #	Unsharp Mask	
 #	Untitled	
 	Up	למעלה
-#	Update	
+	Update	עדכון
 #	Updates	
 	UPPERCASE	אותיות גדולות
 #	Use Default	
 #	User	
 	Username	שם משתמש
 	Value	ערך
-#	Value:	
+	Value:	ערך:
 #	Variables	
 	Version	גרסה
 #	Version {version}	
 	Vertical	אנכי
 	Vertical Alignment	יישור אנכי
 #	Vertical Type Tool	
-#	Vertically	
+	Vertically	אנכית
 #	Very High	
 #	Vibrance	
 #	Video	
@@ -1247,8 +1247,8 @@
 #	Vivid Light	
 	Voice	קול
 	W:	ר:
-#	Warning	
-#	Warnings	
+	Warning	אזהרה
+	Warnings	אזהרות
 #	Warp	
 	Watermark	סימן מים
 	Wave	גל
@@ -1261,7 +1261,7 @@
 #	White Intensity	
 #	White Is High	
 #	Whites	
-#	Width	
+	Width	רוחב
 #	Width and Height	
 	Width:	רוחב:
 	Window	חלון
@@ -1272,22 +1272,22 @@
 #	Workspaces	
 #	X	
 #	Y	
-#	Yellow	
+	Yellow	צהוב
 	Yes	כן
-#	yesterday	
+	yesterday	אתמול
 	Your changes will be lost if you don't save them.	השינויים יאבדו אם לא יישמרו.
 	Zoom	זום
 	Zoom In	הגדלת התצוגה
-#	Zoom in	
+	Zoom in	הגדלה
 	Zoom Out	הקטנת התצוגה
-#	Zoom out	
+	Zoom out	הקטנה
 #	Zoom Tool	
 @plural	{n} commit|{n} commits	{n} קומיט|{n} קומיטים|{n} קומיטים
-#	{n} files	
-#	{n} h ago	
+	{n} files	{n} קבצים
+	{n} h ago	לפני {n} שעות
 @plural	{n} item|{n} items	{n} פריט|{n} פריטים|{n} פריטים
 @plural	{n} Layer|{n} Layers	{n} שכבה|{n} שכבות|{n} שכבות
-#	{n} min ago	
+	{n} min ago	לפני {n} דקות
 @plural	{n} step|{n} steps	{n} צעד|{n} צעדים|{n} צעדים
-#	−Bin	
+	−Bin	−סל
 #	● Recording	
