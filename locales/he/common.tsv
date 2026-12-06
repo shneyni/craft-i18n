@@ -906,56 +906,56 @@ theme	Appearance	מראה
 	Printer:	מדפסת:
 	Printing	הדפסה
 	Print…	הדפסה…
-#	Profile	
-#	Progressive	
-#	Proof Setup	
+	Profile	פרופיל
+	Progressive	מתקדם
+	Proof Setup	הגדרת הגהת צבע
 	Properties	מאפיינים
 	Protect	הגנה
 	PRs	בקשות משיכה
-#	Public Domain	
-#	Punctuation	
+	Public Domain	נחלת הכלל
+	Punctuation	סימני פיסוק
 	Purple	סגול
 	Pyramid	פירמידה
 	Quality	איכות
-#	Quick Actions	
-#	Radial	
-#	Radial Blur	
-#	Radial Blur…	
-#	Radial Gradient	
-#	Radius	
-#	Radius:	
-#	Random	
-#	Range	
-#	Range:	
-#	Rasterize	
-#	Ratio	
-#	Rays	
+	Quick Actions	פעולות מהירות
+	Radial	רדיאלי
+	Radial Blur	טשטוש רדיאלי
+	Radial Blur…	טשטוש רדיאלי…
+	Radial Gradient	מעבר צבע רדיאלי
+	Radius	רדיוס
+	Radius:	רדיוס:
+	Random	אקראי
+	Range	טווח
+	Range:	טווח:
+	Rasterize	המרה למפת סיביות
+	Ratio	יחס
+	Rays	קרניים
 	Ready	מוכן
 	Real name	שם אמיתי
 	Recent	אחרונים
 	Recent Colors	צבעים אחרונים
-#	Recent Files	
+	Recent Files	קבצים אחרונים
 	Recover	שחזור
 	Rectangle	מלבן
-#	Rectangle Tool	
-#	Rectangular	
+	Rectangle Tool	כלי מלבן
+	Rectangular	מלבני
 	Red	אדום
 	Redo	ביצוע מחדש
-#	Reduce Noise	
-#	Refine	
-#	Reflected	
+	Reduce Noise	הפחתת רעש
+	Refine	עידון
+	Reflected	משתקף
 	Refresh	רענון
-#	Regular	
-#	Relative	
-#	Relative Colorimetric	
+	Regular	רגיל
+	Relative	יחסי
+	Relative Colorimetric	קולורימטרי יחסי
 	Relaxed	מרווח
-#	Relief	
+	Relief	תבליט
 	Reload	טעינה מחדש
 	Remove	הסרה
 	Remove Background	הסרת רקע
-#	Remove from favorites	
+	Remove from favorites	הסרה מהמועדפים
 	Rename	שינוי שם
-#	Rename Group…	
+	Rename Group…	שינוי שם קבוצה…
 	Rename Style	שינוי שם סגנון
 	Rename…	שינוי שם…
 	Repeat	חזרה
@@ -963,10 +963,10 @@ theme	Appearance	מראה
 	Replace:	החלפה:
 	Reply	תשובה
 	Report	דוח
-#	Report an Issue…	
-#	Reselect	
+	Report an Issue…	דיווח על בעיה…
+	Reselect	בחירה מחדש
 	Reset	איפוס
-#	Reset Preferences	
+	Reset Preferences	איפוס ההעדפות
 	Reset…	איפוס…
 	Resize panel window	שינוי גודל חלון החלונית
 	Resize panels	שינוי גודל החלוניות
@@ -974,304 +974,304 @@ theme	Appearance	מראה
 	Resolution:	רזולוציה:
 	Restore	שחזור
 	Result	תוצאה
-#	Resume	
+	Resume	המשך
 	Reveal in Finder	הצגה ב־Finder
-#	Reverse	
+	Reverse	היפוך
 	Reverse the order	היפוך הסדר
 	Revert	חזרה לגרסה השמורה
 	Review	סקירה
-#	RGB	
-#	RGB Color	
-#	RGB:	
+	RGB	RGB
+	RGB Color	צבע RGB
+	RGB:	RGB:
 	Right	ימין
-#	Right Diagonal	
+	Right Diagonal	אלכסון ימינה
 	Right:	ימין:
 	Rotate	סיבוב
 	Rotate:	סיבוב:
 	Rotation	סיבוב
 	Rotation:	סיבוב:
 	Rounded Rectangle	מלבן מעוגל
-#	Roundness	
-#	Roundness:	
+	Roundness	עיגוליות
+	Roundness:	עיגוליות:
 	Rows	שורות
 	Ruler	סרגל
-#	Rulers	
-#	Rulers & Grids	
+	Rulers	סרגלים
+	Rulers & Grids	סרגלים ורשתות
 	Russian	רוסית
-#	Sample Size	
-#	Sandstone	
-#	Saturation	
+	Sample Size	גודל דגימה
+	Sandstone	אבן חול
+	Saturation	רוויה
 	Save	שמירה
-#	Save a Copy	
-#	Save a Copy…	
+	Save a Copy	שמירת עותק
+	Save a Copy…	שמירת עותק…
 	Save As	שמירה בשם
 	Save as PDF	שמירה כ־PDF
 	Save as Template	שמירה כתבנית
-#	Save as Template…	
-#	Save As…	
-#	Save Preset…	
-#	Save Selection	
-#	Save Selection…	
+	Save as Template…	שמירה כתבנית…
+	Save As…	שמירה בשם…
+	Save Preset…	שמירת הגדרה קבועה מראש…
+	Save Selection	שמירת הבחירה
+	Save Selection…	שמירת הבחירה…
 	Saved	נשמר
-#	Save…	
+	Save…	שמירה…
 	Scale	קנה מידה
-#	Scale:	
-#	Scaling	
-#	Scratch Disks	
-#	Scratch Disks…	
-#	Screen	
-#	Screen Mode	
+	Scale:	קנה מידה:
+	Scaling	שינוי קנה מידה
+	Scratch Disks	דיסקי עבודה
+	Scratch Disks…	דיסקי עבודה…
+	Screen	מסך
+	Screen Mode	מצב מסך
 	Scripts	כתבים
 	Search	חיפוש
 	Security	אבטחה
-#	Segments	
+	Segments	מקטעים
 	Select	בחירה
 	Select All	בחירת הכול
 	Select Objects	בחירת אובייקטים
-#	Select:	
+	Select:	בחירה:
 	Selected pages	עמודים נבחרים
 	Selection	בחירה
-#	Selection Tool	
-#	Selective	
+	Selection Tool	כלי בחירה
+	Selective	סלקטיבי
 	Send Backward	העברה אחורה
-#	Send to Back	
+	Send to Back	העברה לאחור
 	Sensitivity	רגישות
 	Sent to {printer}	נשלח אל המדפסת {printer}
-#	Services	
+	Services	שירותים
 	Set	קביעה
 	Set as Default	הגדרה כברירת מחדל
-#	Set:	
+	Set:	הגדרה:
 	Settings	הגדרות
-#	Settings:	
+	Settings:	הגדרות:
 	Settings…	הגדרות…
 	Shadow	צל
-#	Shadows	
-#	Shape	
+	Shadows	צללים
+	Shape	צורה
 	Shape Effects	אפקטים של צורה
-#	Shape:	
+	Shape:	צורה:
 	Shapes	צורות
 	Share	שיתוף
-#	Sharpen	
-#	Sharpness	
-#	Shift	
-#	Short Lines	
-#	Short Strokes	
-#	Shortcut	
-#	Shortcuts	
+	Sharpen	חידוד
+	Sharpness	חדות
+	Shift	Shift
+	Short Lines	קווים קצרים
+	Short Strokes	משיכות קצרות
+	Shortcut	קיצור דרך
+	Shortcuts	קיצורי דרך
 	Show	הצגה
-#	Show All	
-#	Show Grid	
-#	Show Guides	
-#	Show in Folder	
-#	Show Mask	
-#	Show Mesh	
-#	Show Rulers	
+	Show All	הצגת הכול
+	Show Grid	הצגת הרשת
+	Show Guides	הצגת קווי עזר
+	Show in Folder	הצגה בתיקייה
+	Show Mask	הצגת המסכה
+	Show Mesh	הצגת הרשת
+	Show Rulers	הצגת סרגלים
 	Show rulers	הצגת סרגלים
-#	Show Tool Tips	
+	Show Tool Tips	הצגת תיאורי כלים
 	Show:	הצגה:
-#	Sides:	
-#	Simplify	
+	Sides:	צדדים:
+	Simplify	פישוט
 	Size	גודל
 	Size:	גודל:
-#	Sketch	
-#	Skew	
-#	Slice	
-#	Slice Options	
-#	Slice Options…	
-#	Slice Tool	
-#	Slices	
-#	Small	
+	Sketch	רישום
+	Skew	הטיה
+	Slice	פרוסה
+	Slice Options	אפשרויות פרוסה
+	Slice Options…	אפשרויות פרוסה…
+	Slice Tool	כלי פרוסה
+	Slices	פרוסות
+	Small	קטן
 	Small Caps	אותיות רישיות קטנות
-#	Smart Blur	
-#	Smart Blur…	
-#	Smart Guides	
-#	Smart quotes	
-#	Smoothness	
-#	Snap to Grid	
-#	Soft	
-#	Soft Light	
-#	Soften	
-#	Softness	
-#	Solarize	
+	Smart Blur	טשטוש חכם
+	Smart Blur…	טשטוש חכם…
+	Smart Guides	קווי עזר חכמים
+	Smart quotes	מרכאות חכמות
+	Smoothness	חלקות
+	Snap to Grid	הצמדה לרשת
+	Soft	רך
+	Soft Light	אור רך
+	Soften	ריכוך
+	Softness	מידת הרכות
+	Solarize	סולריזציה
 	Sort	מיון
 	Sort by	מיון לפי
 	Source	מקור
-#	Source code on GitHub	
+	Source code on GitHub	קוד המקור ב־GitHub
 	Spaces	רווחים
 	Spacing	ריווח
 	Spacing:	ריווח:
-#	Spanish	
-#	Spatter	
+	Spanish	ספרדית
+	Spatter	התזה
 	Special	מיוחד
-#	Speckle	
+	Speckle	גרעיניות נקודתית
 	Speed	מהירות
 	Spelling	איות
-#	Spherize	
+	Spherize	הפיכה לכדור
 	Split	פיצול
-#	Spot Color	
-#	Spray Radius	
+	Spot Color	צבע ספוט
+	Spray Radius	רדיוס ריסוס
 	Square	ריבוע
-#	Square Size	
-#	sRGB IEC61966-2.1	
+	Square Size	גודל ריבוע
+	sRGB IEC61966-2.1	sRGB IEC61966-2.1
 	Stacked	מוערם
-#	Stained Glass	
+	Stained Glass	ויטראז׳
 	Stamp	חותמת
 	Standard	סטנדרטי
-#	Standard Ligatures	
+	Standard Ligatures	ליגטורות רגילות
 	Star	כוכב
 	Start at:	התחלה ב:
 	Statistics	סטטיסטיקה
 	Status	מצב
 	Status Bar	שורת המצב
-#	Stippled	
+	Stippled	מנוקד
 	Stop	עצירה
-#	Strength	
-#	Stretch	
+	Strength	עוצמה
+	Stretch	מתיחה
 	Strikethrough	קו חוצה
-#	Stroke	
-#	Stroke Color	
-#	Stroke Length	
-#	Stroke Options	
-#	Stroke:	
+	Stroke	קו
+	Stroke Color	צבע הקו
+	Stroke Length	אורך הקו
+	Stroke Options	אפשרויות קו
+	Stroke:	קו:
 	Studio	סטודיו
 	Style	סגנון
 	Style:	סגנון:
 	Styles	סגנונות
-#	Stylize	
-#	Subdivisions	
+	Stylize	עיצוב סגנוני
+	Subdivisions	חלוקות משנה
 	Subject	נושא
 	Subscript	כתב תחתי
 	Subset	תת־קבוצה
 	Subtitle	כותרת משנה
-#	Subtract	
-#	Sumi-e	
+	Subtract	חיסור
+	Sumi-e	סומי־אה
 	Summary	סיכום
 	Superscript	כתב עילי
-#	Swatches	
+	Swatches	דוגמיות צבע
 	Symbol	סמל
 	Symbols	סמלים
-#	Sync with system	
+	Sync with system	סנכרון עם המערכת
 	System	מערכת
 	Tab	Tab
 	Table	טבלה
 	Table style	סגנון טבלה
 	Tables	טבלאות
-#	Tabloid	
+	Tabloid	גודל Tabloid
 	Tabs	טאבים
-#	Taper	
-#	Target	
-#	Target:	
-#	Temperature	
+	Taper	הצרה הדרגתית
+	Target	יעד
+	Target:	יעד:
+	Temperature	טמפרטורה
 	Templates	תבניות
 	Text	טקסט
-#	Text color	
+	Text color	צבע הטקסט
 	Text:	טקסט:
-#	Texture	
+	Texture	מרקם
 	The passwords don't match.	הסיסמאות אינן תואמות.
 	Theme	ערכת נושא
 	Thickness	עובי
 	This document has no bookmarks.	אין סימניות במסמך זה.
-#	Threshold	
+	Threshold	סף
 	Thumbnails	תמונות ממוזערות
-#	Tile	
-#	Tile Size	
-#	Tilt	
+	Tile	אריח
+	Tile Size	גודל אריח
+	Tilt	הטיה
 	Time	שעה
-#	Timecode	
-#	Timeline	
-#	Tint	
-#	Tint Color	
+	Timecode	קוד זמן
+	Timeline	ציר זמן
+	Tint	גוון
+	Tint Color	צבע הגוון
 	Title	כותרת
-#	To	
-#	Tolerance	
-#	Tolerance:	
+	To	אל
+	Tolerance	סבילות
+	Tolerance:	סבילות:
 	Tool	כלי
-#	Toolbars	
+	Toolbars	סרגלי כלים
 	Tools	כלים
 	Top	למעלה
-#	Top Left	
-#	Top Right	
+	Top Left	שמאל למעלה
+	Top Right	ימין למעלה
 	Top:	למעלה:
 	Total	סה"כ
-#	Total:	
+	Total:	סך הכול:
 	Tracking	מעקב
 	Transform	המרה
 	Translate	תרגום
 	Transparency	שקיפות
-#	Transparent	
-#	Trap…	
+	Transparent	שקוף
+	Trap…	הרחבת צבע לדפוס…
 	Triangle	משולש
-#	Turbulent	
-#	Twirl	
-#	Twist	
+	Turbulent	מערבולת
+	Twirl	סחרור
+	Twist	פיתול
 	Type	סוג
-#	Type Tool	
+	Type Tool	כלי טקסט
 	Type:	סוג:
 	Typewriter	מכונת כתיבה
-#	Type…	
+	Type…	סוג…
 	Typing	הקלדה
 	Underline	קו תחתון
 	Undo	ביטול פעולה
 	Undo {action}	ביטול {action}
 	Ungroup	פירוק קבוצה
-#	Uniform	
+	Uniform	אחיד
 	Union	איחוד
 	Units	יחידות
 	Unknown	לא ידוע
 	Unlock	ביטול נעילה
-#	Unsaved changes	
-#	Unsharp Mask	
-#	Untitled	
+	Unsaved changes	שינויים שלא נשמרו
+	Unsharp Mask	מסכת חידוד
+	Untitled	ללא שם
 	Up	למעלה
 	Update	עדכון
-#	Updates	
+	Updates	עדכונים
 	UPPERCASE	אותיות גדולות
-#	Use Default	
-#	User	
+	Use Default	שימוש בברירת מחדל
+	User	משתמש
 	Username	שם משתמש
 	Value	ערך
 	Value:	ערך:
-#	Variables	
+	Variables	משתנים
 	Version	גרסה
-#	Version {version}	
+	Version {version}	גרסה {version}
 	Vertical	אנכי
 	Vertical Alignment	יישור אנכי
-#	Vertical Type Tool	
+	Vertical Type Tool	כלי טקסט אנכי
 	Vertically	אנכית
-#	Very High	
-#	Vibrance	
-#	Video	
+	Very High	גבוה מאוד
+	Vibrance	חיוניות צבע
+	Video	וידאו
 	View	תצוגה
-#	Violet	
-#	Visibility	
-#	Vivid Light	
+	Violet	סגול
+	Visibility	נראות
+	Vivid Light	אור חי
 	Voice	קול
 	W:	ר:
 	Warning	אזהרה
 	Warnings	אזהרות
-#	Warp	
+	Warp	עיוות
 	Watermark	סימן מים
 	Wave	גל
-#	Wave…	
-#	Web	
+	Wave…	גל…
+	Web	אינטרנט
 	Website	אתר אינטרנט
 	Weight	משקל
-#	Wet	
-#	White	
-#	White Intensity	
-#	White Is High	
-#	Whites	
+	Wet	רטוב
+	White	לבן
+	White Intensity	עוצמת הלבן
+	White Is High	הלבן הוא הגבוה
+	Whites	לבנים
 	Width	רוחב
-#	Width and Height	
+	Width and Height	רוחב וגובה
 	Width:	רוחב:
 	Window	חלון
-#	Windows	
+	Windows	חלונות
 	Words	מילים
-#	Working CMYK	
-#	Workspace	
-#	Workspaces	
-#	X	
-#	Y	
+	Working CMYK	CMYK לעבודה
+	Workspace	סביבת עבודה
+	Workspaces	סביבות עבודה
+	X	X
+	Y	Y
 	Yellow	צהוב
 	Yes	כן
 	yesterday	אתמול
@@ -1281,7 +1281,7 @@ theme	Appearance	מראה
 	Zoom in	הגדלה
 	Zoom Out	הקטנת התצוגה
 	Zoom out	הקטנה
-#	Zoom Tool	
+	Zoom Tool	כלי תקריב
 @plural	{n} commit|{n} commits	{n} קומיט|{n} קומיטים|{n} קומיטים
 	{n} files	{n} קבצים
 	{n} h ago	לפני {n} שעות
@@ -1290,4 +1290,4 @@ theme	Appearance	מראה
 	{n} min ago	לפני {n} דקות
 @plural	{n} step|{n} steps	{n} צעד|{n} צעדים|{n} צעדים
 	−Bin	−סל
-#	● Recording	
+	● Recording	● הקלטה
