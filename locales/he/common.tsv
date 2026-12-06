@@ -442,7 +442,7 @@ theme	Appearance	מראה
 	File Info…	פרטי קובץ…
 	File Name	שם הקובץ
 	File Size	גודל הקובץ
-#@id	file.close	
+@id	file.close	סגירה
 	Files	קבצים
 	Fill	מילוי
 	Fill:	מילוי:
@@ -452,16 +452,16 @@ theme	Appearance	מראה
 	Find Next	חיפוש הבא
 	Find:	חיפוש:
 	Find…	חיפוש…
-#	Fine Dots	
+	Fine Dots	נקודות עדינות
 	Finish	סיום
 	First	ראשון
 	First commit	הקומיט הראשון
 	Fit	התאמה
-#	Fit in View	
-#	Fixed	
-#	Flash	
+	Fit in View	התאמה לתצוגה
+	Fixed	קבוע
+	Flash	הבזק
 	Flatten	השטחה
-#	Flip	
+	Flip	היפוך
 	Flip Horizontal	היפוך אופקי
 	Flip Vertical	היפוך אנכי
 	Focus	מיקוד
@@ -474,99 +474,99 @@ theme	Appearance	מראה
 	Fonts	גופנים
 	Format	עיצוב
 	Format:	עיצוב:
-#	Fractions	
-#	Frame	
-#	Free	
-#	Free Transform	
-#	French	
-#	Frequency	
+	Fractions	שברים
+	Frame	מסגרת
+	Free	חופשי
+	Free Transform	שינוי חופשי
+	French	צרפתית
+	Frequency	תדירות
 	From	מ־
-#	Frosted	
-#	Full	
+	Frosted	מט
+	Full	מלא
 	Full Screen	מסך מלא
-#	Full Screen Mode	
+	Full Screen Mode	מצב מסך מלא
 	Functions	פונקציות
-#	Gamma	
-#	Gamma Correction	
-#	Gamut Warning	
-#	Gaussian Blur	
-#	Gaussian Blur…	
+	Gamma	גמא
+	Gamma Correction	תיקון גמא
+	Gamut Warning	אזהרת סולם הצבעים
+	Gaussian Blur	טשטוש גאוסיאני
+	Gaussian Blur…	טשטוש גאוסיאני…
 	General	כללי
-#	General…	
-#	Generate	
+	General…	כללי…
+	Generate	יצירה
 	Geometry	גאומטריה
-#	German	
-#	GitHub	
-#	Glass	
-#	Global	
+	German	גרמנית
+	GitHub	GitHub
+	Glass	זכוכית
+	Global	גלובלי
 	Glow	זוהר
-#	Glow Brightness	
-#	Glow Size	
-#	Glyphs	
-#	Good	
-#	Gradient	
-#	Gradient Tool	
-#	Gradients	
-#	Grain	
-#	Grain Type	
-#	Graininess	
-#	Grainy Dots	
+	Glow Brightness	בהירות הזוהר
+	Glow Size	גודל הזוהר
+	Glyphs	גליפים
+	Good	טוב
+	Gradient	מעבר צבע
+	Gradient Tool	כלי מעבר צבע
+	Gradients	מעברי צבע
+	Grain	גרעיניות
+	Grain Type	סוג הגרעיניות
+	Graininess	מידת הגרעיניות
+	Grainy Dots	נקודות גרעיניות
 	Graphic	גרפיקה
-#	Graphics	
+	Graphics	גרפיקה
 	Gray	אפור
-#	Gray Gamma 2.2	
+	Gray Gamma 2.2	גמא אפור 2.2
 	Grayscale	גווני אפור
 	Green	ירוק
-#	Grid	
-#	Grid Size:	
+	Grid	רשת
+	Grid Size:	גודל הרשת:
 	Grid view	תצוגת רשת
-#	Gridline every	
+	Gridline every	קו רשת כל
 	Group	קיבוץ
-#	Group with	
-#	Groups	
-#	Grout Width	
-#	Guides	
-#	Halftone Pattern	
+	Group with	קיבוץ עם
+	Groups	קבוצות
+	Grout Width	רוחב המרווח
+	Guides	קווי עזר
+	Halftone Pattern	תבנית חצי־טון
 	Hand	יד
 	Hand Tool	כלי היד
-#	Hard	
-#	Hard Light	
-#	Hard Mix	
+	Hard	קשה
+	Hard Light	אור חזק
+	Hard Mix	מיזוג קשיח
 	Headings	כותרות
 	Heart	לב
 	Height	גובה
 	Height:	גובה:
 	Help	עזרה
-#	Hexagon	
+	Hexagon	משושה
 	Hidden	מוסתר
 	Hidden text	טקסט מוסתר
-#	Hide	
-#	Hide All	
-#	Hide Grid	
-#	Hide Others	
+	Hide	הסתרה
+	Hide All	הסתרת הכול
+	Hide Grid	הסתרת הרשת
+	Hide Others	הסתרת האחרים
 	High	גבוהה
-#	High Pass	
+	High Pass	מעבר גבוה
 	High Resolution	רזולוציה גבוהה
 	High resolution	רזולוציה גבוהה
-#	Highlight Area	
-#	Highlights	
+	Highlight Area	אזור הדגשה
+	Highlights	אזורים בהירים
 	Hindi	הינדי
-#	Histogram	
-#	History	
+	Histogram	היסטוגרמה
+	History	היסטוריה
 	Hollow	חלול
 	Home	בית
 	Horizontal	אופקי
 	Horizontal scale	קנה מידה אופקי
 	Horizontally	אופקית
-#	Hue	
-#	Hue Shift	
-#	Hue/Saturation…	
+	Hue	גוון
+	Hue Shift	שינוי גוון
+	Hue/Saturation…	גוון/רוויה…
 	Hyphenation	מיקוף
 	Icon	סמל
-#	Ignore	
+	Ignore	התעלמות
 	Ignore All	התעלמות מהכול
 	Image	תמונה
-#	Image Size	
+	Image Size	גודל תמונה
 	Images	תמונות
 	Import	ייבוא
 	Import…	ייבוא…
@@ -575,100 +575,100 @@ theme	Appearance	מראה
 	Index	אינדקס
 	Inflate	ניפוח
 	Info	מידע
-#	Inner Glow…	
-#	Input:	
+	Inner Glow…	זוהר פנימי…
+	Input:	קלט:
 	Insert	הוספה
-#	Inside	
+	Inside	בפנים
 	Inspect Document	בדיקת מסמך
-#	Install Plug-in	
-#	Install Plug-in…	
-#	Intensity	
+	Install Plug-in	התקנת תוסף
+	Install Plug-in…	התקנת תוסף…
+	Intensity	עוצמה
 	Interface	ממשק
-#	Interface Language	
+	Interface Language	שפת ממשק
 	Interface language	שפת הממשק
 	Interface Theme	ערכת נושא לממשק
-#	Interlaced	
-#	Interpolation	
-#	Intersect	
+	Interlaced	שזור
+	Interpolation	אינטרפולציה
+	Intersect	הצטלבות
 	Intersection	חיתוך
 	Invert	היפוך צבעים
-#	Invert Mask	
-#	Isolate	
+	Invert Mask	היפוך מסכה
+	Isolate	בידוד
 	Italian	איטלקית
 	Italic	נטוי
 	Japanese	יפנית
-#	Join	
+	Join	חיבור
 	Join our Discord	הצטרפות ל־Discord שלנו
 	Join the ArtCraft Discord	הצטרפות ל־Discord של ArtCraft
-#	Join the ArtCraft Discord…	
-#	Join us on Discord	
+	Join the ArtCraft Discord…	הצטרפו לשרת Discord של ArtCraft…
+	Join us on Discord	הצטרפו אלינו ב־Discord
 	just now	הרגע
 	Justification	יישור
 	Justify	יישור לשני הצדדים
-#	Keep:	
-#	Kerning	
-#	Keyboard Shortcuts	
-#	Keyboard Shortcuts…	
+	Keep:	שמירה:
+	Kerning	צימוד אותיות
+	Keyboard Shortcuts	קיצורי מקלדת
+	Keyboard Shortcuts…	קיצורי מקלדת…
 	Keywords	מילות מפתח
-#	Kind	
+	Kind	סוג
 	Korean	קוריאנית
-#	Lab	
+	Lab	Lab
 	Label	תווית
 	Labels	תוויות
 	Landscape	לרוחב
 	Language	שפה
-#	Language Options	
-#	Language:	
+	Language Options	אפשרויות שפה
+	Language:	שפה:
 	Large	גדול
 	Lasso	לאסו
-#	Lasso Tool	
+	Lasso Tool	כלי הלאסו
 	Last	אחרון
 	Last commit	הקומיט האחרון
 	Later	מאוחר יותר
-#	Layer	
+	Layer	שכבה
 	Layers	שכבות
 	Layout	פריסה
-#	Layout:	
-#	Leading	
+	Layout:	פריסה:
+	Leading	מרווח בין שורות
 	Left	שמאל
-#	Left Diagonal	
-#	Left to Right	
+	Left Diagonal	אלכסון שמאלה
+	Left to Right	משמאל לימין
 	Left:	שמאל:
-#	Legal	
-#	Length	
-#	Length:	
-#	Lens Flare	
+	Legal	Legal
+	Length	אורך
+	Length:	אורך:
+	Lens Flare	הבזק עדשה
 	Less	פחות
 	Letter	מכתב
-#	Level	
+	Level	רמה
 	Level 1	רמה 1
 	Level 2	רמה 2
 	Level 3	רמה 3
 	Level 4	רמה 4
-#	Levels	
-#	Levels…	
-#	Libraries	
-#	Library	
+	Levels	רמות
+	Levels…	רמות…
+	Libraries	ספריות
+	Library	ספרייה
 	Light	בהיר
-#	Light Blue	
-#	Light Direction	
-#	Light Gray	
+	Light Blue	תכלת
+	Light Direction	כיוון התאורה
+	Light Gray	אפור בהיר
 	Light gray	אפור בהיר
-#	Light Intensity	
-#	Light Theme	
-#	Light Type	
-#	Lighten	
-#	Lighter Color	
-#	Lighting	
-#	Lighting Effects	
-#	Lightness	
+	Light Intensity	עוצמת האור
+	Light Theme	ערכת נושא בהירה
+	Light Type	סוג אור
+	Lighten	הבהרה
+	Lighter Color	צבע בהיר יותר
+	Lighting	תאורה
+	Lighting Effects	אפקטי תאורה
+	Lightness	בהירות
 	Line	קו
 	Line delta	הפרש שורות
 	Line spacing	מרווח בין שורות
 	Linear	לינארי
-#	Linear Burn	
-#	Linear Gradient	
-#	Linear Light	
+	Linear Burn	צריבה ליניארית
+	Linear Gradient	מעבר צבע ליניארי
+	Linear Light	אור ליניארי
 	Lines	שורות
 	Lines +/−	שורות +/−
 	Lines added	שורות שנוספו
@@ -676,226 +676,226 @@ theme	Appearance	מראה
 	Link	קישור
 	Links	קישורים
 	List	רשימה
-#	List View	
+	List View	תצוגת רשימה
 	List view	תצוגת רשימה
 	Location	מיקום
-#	Location:	
-#	Lock	
-#	Lock Guides	
-#	Lock Slices	
+	Location:	מיקום:
+	Lock	נעילה
+	Lock Guides	נעילת קווי עזר
+	Lock Slices	נעילת פרוסות
 	Locked	נעול
-#	Long Lines	
-#	Long Strokes	
+	Long Lines	קווים ארוכים
+	Long Strokes	משיכות ארוכות
 	Low	נמוכה
 	lowercase	אותיות קטנות
-#	Luminance	
-#	Luminosity	
-#	Magenta	
-#	Magic Wand Tool	
+	Luminance	בהיקות
+	Luminosity	זוהר
+	Magenta	מג'נטה
+	Magic Wand Tool	כלי שרביט הקסם
 	Magnification	הגדלה
 	Margins	שוליים
-#	Mask	
-#	Masks	
-#	Matte	
+	Mask	מסכה
+	Masks	מסכות
+	Matte	מט
 	Maximize	הגדלה
 	Maximum	מקסימום
 	Measure	מדידה
-#	Median	
+	Median	חציון
 	Medium	בינוני
-#	Medium Dots	
-#	Medium Gray	
-#	Medium Lines	
+	Medium Dots	נקודות בינוניות
+	Medium Gray	אפור בינוני
+	Medium Lines	קווים בינוניים
 	Merge	מיזוג
 	Merge Cells	מיזוג תאים
-#	Merge Layers	
+	Merge Layers	מיזוג שכבות
 	Merged PRs	בקשות משיכה שמוזגו
-#	Mesh	
-#	Message:	
+	Mesh	רשת
+	Message:	הודעה:
 	Metadata	מטא־נתונים
-#	Method	
-#	Method:	
-#	Mezzotint	
-#	Mezzotint…	
+	Method	שיטה
+	Method:	שיטה:
+	Mezzotint	מזוטינט
+	Mezzotint…	מזוטינט…
 	Middle	אמצע
 	Midpoint	נקודת אמצע
-#	Midtones	
+	Midtones	גווני ביניים
 	Millimeters	מילימטרים
 	Minimize	מזעור
 	Minimum	מינימום
-#	Mirror	
-#	Missing	
+	Mirror	שיקוף
+	Missing	חסר
 	Mobile	נייד
-#	Mode	
-#	Mode:	
+	Mode	מצב
+	Mode:	מצב:
 	Model	מודל
 	Models	מודלים
-#	Modern	
+	Modern	מודרני
 	Modified	שונה
-#	Modify	
-#	Monitor RGB	
-#	Mono	
-#	Monochrome	
+	Modify	שינוי
+	Monitor RGB	RGB של המסך
+	Mono	מונו
+	Monochrome	מונוכרום
 	More	עוד
-#	Mosaic	
-#	Mosaic Tiles	
-#	Motion	
+	Mosaic	פסיפס
+	Mosaic Tiles	אריחי פסיפס
+	Motion	תנועה
 	Move	העברה
 	Move Down	הזזה למטה
-#	Move Panel	
+	Move Panel	העברת החלונית
 	Move Up	הזזה למעלה
-#	Multiply	
+	Multiply	הכפלה
 	Name	שם
 	Name (A–Z)	שם (א–ת)
 	Name:	שם:
 	Navigation	ניווט
-#	Navigator	
-#	Neon Glow	
+	Navigator	נווט
+	Neon Glow	זוהר ניאון
 	Never	לעולם לא
 	New	חדש
 	New Document	מסמך חדש
 	New document	מסמך חדש
 	New from Template	חדש מתבנית
 	New Group	קבוצה חדשה
-#	New Guide	
-#	New Layer	
-#	New Layer…	
+	New Guide	קו עזר חדש
+	New Layer	שכבה חדשה
+	New Layer…	שכבה חדשה…
 	New Style…	סגנון חדש…
-#	New Swatch…	
+	New Swatch…	דוגמית חדשה…
 	New Window	חלון חדש
-#	New Workspace	
-#	New Workspace…	
+	New Workspace	סביבת עבודה חדשה
+	New Workspace…	סביבת עבודה חדשה…
 	New…	חדש…
 	Next	הבא
-#	Next Appearance Mode	
+	Next Appearance Mode	מצב המראה הבא
 	Next Change	השינוי הבא
 	Next Page	העמוד הבא
 	Next page	העמוד הבא
 	No	לא
 	No Color	ללא צבע
-#	No Dither	
-#	No Document	
-#	No document	
-#	No document open	
+	No Dither	ללא ריטוט
+	No Document	אין מסמך
+	No document	אין מסמך
+	No document open	אין מסמך פתוח
 	No limit	ללא הגבלה
 	No matches.	לא נמצאו התאמות.
-#	No matching commands	
+	No matching commands	אין פקודות תואמות
 	No recent files	אין קבצים אחרונים
 	No results	אין תוצאות
-#	No Selection	
-#	No selection	
-#	Noise	
+	No Selection	אין בחירה
+	No selection	אין בחירה
+	Noise	רעש
 	Nonbreaking Space	רווח בלתי ניתן לשבירה
 	None	ללא
 	Normal	רגיל
-#	Not available	
-#	NTSC Colors	
+	Not available	לא זמין
+	NTSC Colors	צבעי NTSC
 	Number	מספר
 	Object	אובייקט
-#	Octagon	
-#	Odd Fields	
+	Octagon	מתומן
+	Odd Fields	שדות אי־זוגיים
 	Odd pages only	עמודים אי-זוגיים בלבד
 	Off	כבוי
-#	Offline	
-#	Offset	
-#	Offset:	
+	Offline	לא מקוון
+	Offset	היסט
+	Offset:	היסט:
 	OK	אישור
 	Omit	השמטה
 	On	מופעל
-#	Only Web Colors	
+	Only Web Colors	צבעי אינטרנט בלבד
 	Opacity	אטימות
 	Opacity:	אטימות:
 	Open	פתיחה
 	Open link	פתיחת קישור
 	Open Recent	פתיחה אחרונה
-#	OpenType	
+	OpenType	OpenType
 	Open…	פתיחה…
-#	Optimized	
+	Optimized	ממוטב
 	Options	אפשרויות
 	Options…	אפשרויות…
 	Orange	כתום
-#	Ordinals	
+	Ordinals	מספרים סידוריים
 	Orientation	כיוון
 	Orientation:	כיוון:
 	Original	מקורי
 	Other	אחר
-#	Outer Glow…	
+	Outer Glow…	זוהר חיצוני…
 	Outline	חלוקה לרמות
 	Output	פלט
-#	Output:	
-#	Outside	
+	Output:	פלט:
+	Outside	מחוץ
 	Oval	אליפסה
 	Overlap:	חפיפה:
-#	Overlay	
-#	Package…	
+	Overlay	שכבת־על
+	Package…	אריזה…
 	Page	עמוד
 	Page {page} of {pages}	עמוד {page} מתוך {pages}
 	Pages	עמודים
-#	Painting	
-#	Panel	
-#	Panel menu	
-#	Panel Options…	
+	Painting	ציור
+	Panel	חלונית
+	Panel menu	תפריט החלונית
+	Panel Options…	אפשרויות חלונית…
 	Panels	חלוניות
 	Paper	נייר
 	Paragraph	פסקה
-#	Paragraph Styles	
+	Paragraph Styles	סגנונות פסקה
 	Password	סיסמה
 	Paste	הדבקה
 	Paste Special	הדבקה מיוחדת
-#	Patchwork	
+	Patchwork	טלאים
 	Path	נתיב
-#	Path:	
+	Path:	נתיב:
 	Paths	נתיבים
 	Pattern	תבנית
-#	Pattern Type	
+	Pattern Type	סוג תבנית
 	Pause	השהיה
 	Pen	עט
-#	Pen Tool	
+	Pen Tool	כלי עט
 	Pencil	עיפרון
-#	Pencil Tool	
-#	Pentagon	
-#	Percent	
+	Pencil Tool	כלי עיפרון
+	Pentagon	מחומש
+	Percent	אחוז
 	Percentage	אחוז
-#	Performance	
+	Performance	ביצועים
 	Perimeter	היקף
-#	Perspective	
+	Perspective	פרספקטיבה
 	Photo	תמונה
-#	Photocopy	
+	Photocopy	צילום מסמכים
 	Picas	פיקות
-#	Pin Light	
+	Pin Light	אור סיכה
 	Pink	ורוד
-#	Pixel	
-#	Pixelate	
-#	Pixels	
+	Pixel	פיקסל
+	Pixelate	פיקסול
+	Pixels	פיקסלים
 	Play	הפעלה
-#	Plug-ins	
-#	Point	
-#	Pointillize	
-#	Pointillize…	
+	Plug-ins	תוספים
+	Point	נקודה
+	Pointillize	יצירת אפקט נקודות
+	Pointillize…	יצירת אפקט נקודות…
 	Points	נקודות
 	Polygon	מצולע
-#	Polygon Tool	
+	Polygon Tool	כלי מצולע
 	Polyline	קו שבור
 	Portrait	לאורך
-#	Portuguese	
+	Portuguese	פורטוגזית
 	Position	מיקום
 	Position:	מיקום:
-#	Postcard	
+	Postcard	גלויה
 	Poster	פוסטר
-#	Poster Edges	
-#	Posterization	
-#	Posterize	
+	Poster Edges	קצוות פוסטר
+	Posterization	פוסטריזציה
+	Posterize	פוסטריזציה
 	Preferences	העדפות
 	Preferences…	העדפות…
 	Prefix	קידומת
-#	Preserve	
-#	Preserve Luminosity	
-#	Preset	
-#	Preset Manager	
-#	Preset:	
+	Preserve	שימור
+	Preserve Luminosity	שימור הבהיקות
+	Preset	הגדרה קבועה מראש
+	Preset Manager	מנהל הגדרות קבועות מראש
+	Preset:	הגדרה קבועה מראש:
 	Presets	הגדרות קבועות מראש
-#	Presets:	
-#	Press keys…	
-#	Pressure	
+	Presets:	הגדרות קבועות מראש:
+	Press keys…	הקש מקשים…
+	Pressure	לחץ
 	Preview	תצוגה מקדימה
 	Previous	הקודם
 	Previous Change	השינוי הקודם
