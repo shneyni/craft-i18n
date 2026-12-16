@@ -1,4 +1,5 @@
 # Draft rows in locales/he/common.tsv. Not read by the apps.
+# The @id file.close entry is intentionally omitted: draft lists exclude @id rows because Weblate cannot offer them for review. Its Hebrew translation remains in locales/he/common.tsv.
 	1 file
 	16 bit
 	24 bit
