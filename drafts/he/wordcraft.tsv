@@ -1,3 +1,78 @@
 	Last Modified
 @plural	{n} h ago|{n} h ago
 @plural	{n} min ago|{n} min ago
+	Accept All Changes and Stop Tracking
+	Accept and Move to Next
+	Advanced Properties…
+	All documents based on the Normal template?
+	Arrange All
+	Bright Green
+	Check for\nUpdates…
+	Close Document
+	Corporate Author
+	Dark Blue
+	Dark Red
+	Dark Yellow
+	Dock Left
+	Dock Right
+	Float
+	Gray-25%
+	Gray-50%
+	Macro name:
+	Move Pane: {title}
+	Pane Options
+	Record…
+	Reject All Changes and Stop Tracking
+	Reject and Move to Next
+	Resize Pane
+	Run
+	Scale Font Sizes
+	Separate text with
+	Styles Pane Position
+	Teal
+	There are no macros yet. Record one to add it here.
+	Turquoise
+	View and edit the document's custom properties.
+	Default formatting
+	Formatting saved for new documents:
+	New Documents Based on This Template
+	New documents based on this template
+	New documents will use this font.
+	New documents will use this page setup.
+	New documents will use this paragraph formatting.
+	New documents will use this style.
+	New documents will use WordCraft's built-in formatting.
+	New documents will use WordCraft's built-in formatting. Your saved defaults can't be recovered. Reset?
+	No other WordCraft windows are open.
+	Only in this document
+	only the desktop app has several windows
+	pi
+	Radial
+	Reset Default Formatting
+	Set As Default (Font)
+	Set As Default (Page Setup)
+	Set As Default (Paragraph)
+	Switch Windows
+	Switch\nWindows
+	Synchronous Scrolling
+	The Normal template couldn't be read, so this document uses WordCraft's built-in formatting.
+	This document only?
+	this session has no Normal template (headless or without preferences)
+	this session has no Normal template (headless or without preferences): use "scope": "document"
+	turn on View Side by Side first
+	Use the current style set and theme for all new documents?
+	Use this formatting as the default for:
+	View Side by Side
+	{paper}   {width} × {height}
+	Diagram
+	Insert Diagram
+	Diagram Design
+	Diagram Styles
+	Decorative Text
+	Decorative Text Styles
+	select a diagram first
+	this diagram was made in another program: WordCraft shows it but can't edit it
+	this diagram can't be edited
+@msg	a diagram holds at most {MAX_ITEMS} items
+@msg	unknown decorative text style `{id}`
+	select a shape or decorative text first
